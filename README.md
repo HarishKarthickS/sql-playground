@@ -1,6 +1,6 @@
 # SQL Playground
 
-A local SQLite client: schema tree, SQL editor, results table. Work Sans for chrome; IBM Plex Mono for SQL and cells. Light gray shell with one teal accent — Harbor Bindery is still the seed (customers, paper stock, invoices, lines, payments), not the UI.
+A local SQLite workspace with a schema tree, SQL editor, results table, and saved queries. The bundled Harbor Bindery sample contains customers, stock, invoices, line items, and payments.
 
 ## Run it
 
